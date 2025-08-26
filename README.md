@@ -96,13 +96,14 @@ Feche o terminal ou clique em **Encerrar Dashboard**
 
 ## 📌 Próximos Passos
 - Suporte a ações fracionárias (`F`)  
-- Exportação de relatórios em PDF/Excel  
-- Notificações automáticas de variação  
+- Notificações automáticas de variação via bot (telegram ou whatsapp para variações abruptas)
+- Aba para análise de dividendos
+- Aba para análise completa de cada Empresa cotada  
 
 ---
 
 ## 📷 Screenshot  
-![Monitor de Ações](imagem.png) 
+![Monitor de Ações](imagem.jpg) 
 
 ---
 
