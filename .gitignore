@@ -1,0 +1,7 @@
+backup/
+logs/*
+test/
+dividends_kpi/
+utils/
+dividends_kpi.py
+ARCHTECTURE.MD
